@@ -1,0 +1,8 @@
+/* Generated from docs/tokens.json. Change values there first. */
+:root {
+  --ground: #060b12; --panel: #0c141d; --raised: #121d28; --line: #22313e; --line-strong: #6b8091;
+  --text: #eef4f1; --soft: #a9b7bd; --lime: #a8e64c; --lime-bright: #bdf268; --on-lime: #0b1404;
+  --aqua: #5fd6c4; --gold: #f0cf7a; --danger: #ff9d8f;
+  --radius-s: 10px; --radius-m: 14px; --radius-l: 22px;
+  --font: "Onest Variable", system-ui, sans-serif;
+}

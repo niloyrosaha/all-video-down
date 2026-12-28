@@ -1,0 +1,25 @@
+const errors: Record<string, string> = {
+  bad_link: "That link doesn't work. Copy it again from the app's Share menu.",
+  bad_input: "Some details aren't right. Check them and try again.",
+  unsupported_site: "Only TikTok, Facebook and Instagram links work.",
+  private_video: "This video is private, so we can't get it.",
+  login_wall: "Instagram won't show this video to people who aren't signed in. It may be private, or Instagram may be limiting us. If it's public, try again later.",
+  video_missing: "We couldn't find this video. It may have been deleted.",
+  not_a_video: "There's no video at this link. Open the post itself and copy its link.",
+  live_video: "Live videos can't be saved.",
+  too_long: "This video is longer than 30 minutes, which is our limit.",
+  too_large: "This file is over 300 MB. Choose a lower quality.",
+  too_slow: "The other site took too long to answer. Try again in a minute.",
+  blocked: "This video is blocked because its owner asked us to.",
+  too_many: "You've reached the limit for now. Try again in a few minutes.",
+  busy: "A lot of people are saving videos right now. Try again in a minute.",
+  paused: "Saving is paused for this site while we fix something. Try again later.",
+  unavailable: "Our server isn't answering. Try again in a minute.",
+  expired: "This has expired. Find the video again.",
+  platform_unreachable: "We can't reach that site right now. Try again soon.",
+  platform_changed: "We couldn't get this video. The site may have changed something. Try again later.",
+  forbidden: "Your browser blocked something this page needs. Reload the page and try again.",
+  offline: "No connection. Check your internet and try again.",
+};
+
+export const explain = (code: string) => errors[code] ?? errors.unavailable;

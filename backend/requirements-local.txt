@@ -1,0 +1,3 @@
+# For running on your own computer: keeps the queue in memory, so Redis is not needed.
+-r requirements.txt
+fakeredis==2.42.0
